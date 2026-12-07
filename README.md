@@ -61,9 +61,9 @@ Key points:
 
 | Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
 |-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
+|    1.178                    |        1.0                   |
+|    1.228                    |        2.0                   |
+|    1.268                    |        3.0                   |
 
 <img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
 
@@ -71,13 +71,14 @@ Key points:
 
 | Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
 |-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
+|    0.914                    |      1.0                     |
+|    0.943                    |      2.0                     |
+|    0.956                    |      3.0                     |
 ---
 
 ## MODEL GRAPH
-*(Insert IV characteristics graph and optical power plots here)*
+<img width="1599" height="1499" alt="image" src="https://github.com/user-attachments/assets/628fd773-a2a8-449c-8196-74e01144f5e2" />
+
 
 ---
 
